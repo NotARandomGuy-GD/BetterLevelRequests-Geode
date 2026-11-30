@@ -1,0 +1,18 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "win": "2.2091",
+    "mac": "2.2091",
+    "android": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "level.requests",
+  "name": "Better Level Requests",
+  "version": "v1.0.0",
+  "developer": "NotARandomGuy",
+  "description": "A better way to manage Geometry Dash level requests.",
+  "tags": [
+    "online",
+    "utility"
+  ]
+}
