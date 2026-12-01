@@ -38,6 +38,18 @@ jobs:
           sdk: given
           target: ${{ matrix.target }}
 
+      - name: Rename .geode package
+        shell: pwsh
+        env:
+          BUILD_OUTPUT: ${{ steps.build.outputs.build-output }}
+        run: |
+          $packages = @(Get-ChildItem -LiteralPath $env:BUILD_OUTPUT -Filter '*.geode' -File)
+          if ($packages.Count -ne 1) {
+            throw "Expected one .geode package in '$env:BUILD_OUTPUT', found $($packages.Count)."
+          }
+          $destination = Join-Path $packages[0].DirectoryName 'notarandomguy.gdlvlreq.geode'
+          Move-Item -LiteralPath $packages[0].FullName -Destination $destination
+
       - name: Upload .geode package
         uses: actions/upload-artifact@v4
         with:
