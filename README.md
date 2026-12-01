@@ -1,12 +1,8 @@
 # Better Level Requests
 
-<p align="center">
-  <img src="logo.png" width="180" alt="Better Level Requests logo">
-</p>
+![Better Level Requests logo](logo.png)
 
-<p align="center">
-  A better way to manage Geometry Dash level requests.
-</p>
+*A better way to manage Geometry Dash level requests.*
 
 ---
 
@@ -24,17 +20,13 @@ Just open your request list, pick a level, and play!
 
 ### 1. Access your requests directly from the main menu
 
-<p align="center">
-  <img src="Showcase1.png" width="90%" alt="Better Level Requests in the Geometry Dash main menu">
-</p>
+![Better Level Requests in the Geometry Dash main menu](Showcase1.png)
 
 Open the request manager using the button on the Geometry Dash main menu.
 
 ### 2. Browse your requests in-game
 
-<p align="center">
-  <img src="Showcase2.png" width="90%" alt="In-game level requests display">
-</p>
+![In-game level requests display](Showcase2.png)
 
 Your requests appear as an online level list.
 
@@ -42,9 +34,7 @@ Your requests appear as an online level list.
 
 ### 3. Let viewers submit requests
 
-<p align="center">
-  <img src="Showcase3.png" width="90%" alt="Better Level Requests submission website">
-</p>
+![Better Level Requests submission website](Showcase3.png)
 
 Viewers can submit levels through the [request website](https://gdlvlreq.pages.dev/) by entering your Geometry Dash username and the requested level ID.
 
